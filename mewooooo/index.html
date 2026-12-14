@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111c36"><title>UP TGT Smart Prep | Mock Test</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css"></head><body>
+<header class="top"><a class="brand"><span class="logo">SP</span><span><b>UP TGT <i>SMART PREP</i></b><small>AI-ASSISTED EXAM PRACTICE</small></span></a><span class="top-tag">● MOCK EXAMINATION</span></header><main>
+<section id="home" class="welcome wrap"><div><label class="eyebrow">UP TGT • SOCIAL STUDIES</label><h1>Prepare with purpose.<br><em>Perform with confidence.</em></h1><p class="lead">A full-length practice examination with timed navigation, negative marking and a detailed performance report.</p><div class="stats"><div><b>120</b><small>Questions</small></div><div><b>120 min</b><small>Duration</small></div><div><b>360</b><small>Maximum marks</small></div></div><button class="primary" id="start">Start examination →</button><small class="hint">English medium · Practice question bank · Answers shown after submission</small></div><aside class="overview"><div class="ov-title"><span class="spark">✦</span><div><small>EXAM OVERVIEW</small><h2>Test structure</h2></div></div><div class="split"><span class="gold-dot"></span><div><b>General Knowledge</b><small>Questions 1–30</small></div><strong>30</strong></div><div class="split"><span class="blue-dot"></span><div><b>Social Studies</b><small>Questions 31–120</small></div><strong>90</strong></div><hr><small class="eyebrow">MARKING SCHEME</small><div class="marks"><div><b class="green">+3</b><small>Correct</small></div><div><b class="red">−1</b><small>Incorrect</small></div><div><b>0</b><small>Skipped</small></div></div><p class="notice">ⓘ Pattern is configured from the reference details you supplied; verify the latest official notification before treating it as definitive.</p><div class="mini-result"><div class="mini-result-head"><div><small>LAST TEST RESULT</small><strong>Mock Test 01</strong></div><span class="mini-status">Not attempted</span></div><div class="mini-result-body"><div class="mini-score"><span id="sideScore">--</span><small>out of 360</small></div><div class="mini-metrics"><div><b id="sideAccuracy">--</b><small>Accuracy</small></div><div><b id="sideAttempted">--</b><small>Attempted</small></div></div></div><div class="mini-progress"><span></span></div></div></aside></section>
+<section id="instructions" class="wrap hidden"><div class="panel narrow"><label class="eyebrow">BEFORE YOU BEGIN</label><h2>Examination instructions</h2><ol><li>There are 120 multiple-choice questions.</li><li>Total duration is 120 minutes.</li><li>Correct answer: +3 marks; incorrect answer: −1 mark.</li><li>Unanswered question: 0 marks.</li><li>Use the palette to move between questions.</li><li>Mark questions for review and revisit them before submission.</li><li>The test auto-submits when the timer reaches zero.</li><li>Answers cannot be changed after final submission.</li></ol><label class="agree"><input type="checkbox" id="agree"> I have read and understood the instructions.</label><div class="actions"><button class="secondary" id="back">Back</button><button class="primary" id="begin" disabled>Begin test →</button></div></div></section>
+<section id="exam" class="wrap hidden"><div class="exam-head"><div><label class="eyebrow">FULL-LENGTH MOCK TEST</label><h2>UP TGT Social Studies</h2><p id="sectionLabel">General Knowledge · Questions 1–30</p></div><div class="timer"><small>TIME LEFT</small><b id="clock">02:00:00</b></div></div><div class="progress"><div><span>Test progress</span><b id="progressText">0 of 120 answered</b></div><div class="track"><span id="progressBar"></span></div></div><div class="layout"><article class="question panel"><div class="qmeta"><span id="qno">QUESTION 01 / 120</span><span id="qsubject">GENERAL KNOWLEDGE</span></div><h3 id="question">Question text</h3><div id="options" class="options"></div><div class="qfoot"><button class="link" id="clear">Clear response</button><small id="saved">Your response is saved automatically</small></div><div class="actions"><button class="secondary" id="prev">← Previous</button><button class="review" id="mark">☆ Mark for review</button><button class="primary push" id="next">Save & Next →</button></div></article><aside class="palette panel"><div class="palette-head"><div><small>QUESTION NAVIGATOR</small><h3>Question palette</h3></div><button class="collapse" id="collapse">⌃</button></div><div class="legend"><span><i class="lg-a"></i> Answered</span><span><i class="lg-n"></i> Not answered</span><span><i class="lg-r"></i> Review</span><span><i class="lg-c"></i> Current</span></div><div class="pal-section"><b>GENERAL KNOWLEDGE</b><div id="gk" class="grid-palette"></div></div><div class="pal-section"><b>SOCIAL STUDIES</b><div id="ss" class="grid-palette"></div></div><div class="counts"><span>Answered <b id="answered">0</b></span><span>Review <b id="reviews">0</b></span><span>Not visited <b id="unvisited">120</b></span></div><button class="submit" id="submit">Submit examination</button></aside></div></section>
+<section id="result" class="wrap hidden"><div class="result-title"><label class="eyebrow">EXAMINATION COMPLETED</label><h2>Your performance report</h2><p>Review your score, accuracy and topic-wise performance.</p></div><div class="hero-result"><div class="ring" id="ring"><div><b id="score">0</b><small>/ 360 MARKS</small></div></div><div><small class="eyebrow">YOUR MOCK TEST SCORE</small><h2 id="resultMessage">Your report is ready.</h2><p id="resultSub">Review the analysis below.</p><div class="pills"><span id="accuracy">Accuracy 0%</span><span id="attempted">Attempted 0/120</span></div></div></div><div class="result-stats"><div><small>CORRECT</small><b class="green" id="correct">0</b><span>+3 each</span></div><div><small>INCORRECT</small><b class="red" id="incorrect">0</b><span>−1 each</span></div><div><small>SKIPPED</small><b id="skipped">0</b><span>0 marks</span></div><div><small>TIME USED</small><b id="used">0m</b><span>Out of 120 minutes</span></div></div><div class="result-grid"><article class="panel"><small class="eyebrow">SUBJECT PERFORMANCE</small><h3>Section-wise accuracy</h3><div id="sections"></div></article><article class="panel"><small class="eyebrow">YOUR NEXT STEPS</small><h3>Preparation insights</h3><div id="insights"></div></article></div><article class="panel topic-panel"><small class="eyebrow">TOPIC-WISE BREAKDOWN</small><h3>Accuracy by topic</h3><div class="table-scroll"><table><thead><tr><th>Topic</th><th>Attempted</th><th>Correct</th><th>Accuracy</th><th>Recommendation</th></tr></thead><tbody id="topics"></tbody></table></div></article><div class="actions center"><button class="secondary" id="answersReview">Review answers</button><button class="secondary" id="download">Download report</button><button class="primary" id="retake">Retake mock test ↻</button></div><article id="answerPanel" class="panel hidden"><div class="palette-head"><div><small>ANSWER KEY & EXPLANATIONS</small><h3>Review your responses</h3></div><button class="link" id="closeAnswers">Close ×</button></div><div id="answerList"></div></article></section></main><footer><b>UP TGT SMART PREP</b><span>Independent practice platform · Not an official government website</span></footer>
+<div id="modal" class="modal hidden"><div class="modal-box"><span class="modal-icon">?</span><h3>Submit your examination?</h3><p id="modalText"></p><div class="actions"><button class="secondary" id="cancel">Continue test</button><button class="primary" id="confirm">Submit now</button></div></div></div><div id="toast" class="toast hidden"></div><script src="script.js"></script><script>
+(function () {
+  var score = document.getElementById("score");
+  var accuracy = document.getElementById("accuracy");
+  var attempted = document.getElementById("attempted");
+  var sideScore = document.getElementById("sideScore");
+  var sideAccuracy = document.getElementById("sideAccuracy");
+  var sideAttempted = document.getElementById("sideAttempted");
+  var miniStatus = document.querySelector(".mini-status");
+  var miniProgress = document.querySelector(".mini-progress span");
+  var miniRing = document.querySelector(".mini-score");
+
+  function updateSideResult() {
+    if (!score || score.textContent === "0") return;
+    var accuracyValue = accuracy.textContent.replace("Accuracy ", "").replace("%", "");
+    var attemptedValue = attempted.textContent.match(/(\d+)\/120/);
+    var resultData = {
+      score: score.textContent,
+      accuracy: accuracyValue,
+      attempted: attemptedValue ? attemptedValue[1] : "0"
+    };
+
+    sideScore.textContent = resultData.score;
+    sideAccuracy.textContent = parseFloat(resultData.accuracy).toFixed(1) + "%";
+    sideAttempted.textContent = resultData.attempted + "/120";
+    miniStatus.textContent = "Completed";
+    miniProgress.style.width = (Number(resultData.attempted) / 120 * 100) + "%";
+    var angle = Math.max(0, Math.min(360, Number(resultData.score) / 360 * 360));
+    miniRing.style.background =
+      "radial-gradient(circle at center, #fff 55%, transparent 56%), conic-gradient(#14b8a6 0deg, #2563eb " +
+      angle + "deg, #dbe7e8 " + angle + "deg)";
+    try {
+      localStorage.setItem("up-tgt-last-result", JSON.stringify(resultData));
+    } catch (e) {}
+  }
+
+  try {
+    var saved = JSON.parse(localStorage.getItem("up-tgt-last-result"));
+    if (saved) {
+      sideScore.textContent = saved.score;
+      sideAccuracy.textContent = parseFloat(saved.accuracy).toFixed(1) + "%";
+      sideAttempted.textContent = saved.attempted + "/120";
+      miniStatus.textContent = "Completed";
+      miniProgress.style.width = (Number(saved.attempted) / 120 * 100) + "%";
+      var savedAngle = Math.max(0, Math.min(360, Number(saved.score) / 360 * 360));
+      miniRing.style.background =
+        "radial-gradient(circle at center, #fff 55%, transparent 56%), conic-gradient(#14b8a6 0deg, #2563eb " +
+        savedAngle + "deg, #dbe7e8 " + savedAngle + "deg)";
+    }
+  } catch (e) {}
+
+  var resultPanel = document.getElementById("result");
+  if (resultPanel) {
+    var observer = new MutationObserver(function () {
+      if (!resultPanel.classList.contains("hidden")) updateSideResult();
+    });
+    observer.observe(resultPanel, { attributes: true, attributeFilter: ["class"] });
+  }
+})();
+</script></body></html>
